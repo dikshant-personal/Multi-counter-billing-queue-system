@@ -1,6 +1,6 @@
-# Multi-counter-billing-queue-system
 
-# Multi-Counter Billing Queue System (C & C++)
+
+# Multi-Counter Billing Queue System (C++)
 
 A console-based **Multi-Counter Billing Queue System** implemented in **C** and **C++** that simulates supermarket or retail checkout counters using **FIFO (First-In, First-Out)** queues and smart load-balancing routing.
 
@@ -35,11 +35,3 @@ In busy retail stores, inefficient counter allocation leads to long wait times a
    - Displays a live status dashboard showing waiting queues and revenue across all counters.
 
 ---
-
-## Project Structure
-
-```text
-multi-counter-billing-system/
-├── billing_queue.c     # C implementation using circular array queues and structs
-├── billing_queue.cpp   # C++ implementation using STL (queue, vector) and OOP
-└── README.md           # Project documentation
